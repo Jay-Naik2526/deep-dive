@@ -8,7 +8,7 @@ The page is a body of water. The deeper you go, the darker and stranger it gets.
 Projects live at different depths. Skills sit on a sonar. GitHub activity glows as plankton.<br>
 There's a diver you can interrogate, and a secret at the very bottom.
 
-**[▶ Dive in: jaynaik.antideploy.app](https://jaynaik.antideploy.app)**
+**[▶ Dive in: jaynaik-portfolio.vercel.app](https://jaynaik-portfolio.vercel.app)**
 
 ![React](https://img.shields.io/badge/React_19-0a1f33?style=for-the-badge&logo=react&logoColor=61dafb)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0a1f33?style=for-the-badge&logo=typescript&logoColor=3178c6)

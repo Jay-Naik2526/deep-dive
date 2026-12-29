@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react'
 import { onFrame } from '../world'
 
 /**
- * Live recreation of the jaynaik.tech holographic home screen:
+ * Live recreation of the previous portfolio’s holographic home screen:
  * a glowing cyan wireframe torus knot, drifting particles, title and nav tiles.
  * Drawn with a tiny 3D projection on a 2D canvas, so it costs almost nothing.
  */

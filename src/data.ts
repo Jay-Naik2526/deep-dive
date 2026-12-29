@@ -4,7 +4,7 @@ export const profile = {
   name: 'Jay Naik',
   email: 'naikjay208@gmail.com',
   location: 'Navsari, Gujarat · India',
-  site: 'https://jaynaik.antideploy.app',
+  site: 'https://jaynaik-portfolio.vercel.app',
   github: 'https://github.com/Jay-Naik2526',
   linkedin: 'https://www.linkedin.com/in/jay-naik-68a00231a',
   resume: '/Jay_Naik_Resume.pdf',
