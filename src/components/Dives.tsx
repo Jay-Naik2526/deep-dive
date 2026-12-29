@@ -3,7 +3,7 @@ import { createPortal } from 'react-dom'
 import { AnimatePresence, motion, useMotionValue, useSpring, useTransform } from 'motion/react'
 import { BendText } from './BendText'
 import { HoloPreview } from './Holo'
-import { allProjects, depthOf, featured, writeups, type Project } from '../data'
+import { allProjects, depthOf, featured, isDownload, writeups, type Project } from '../data'
 import { caseFx } from '../caseFx'
 import { lockScroll, onFrame, ripple, world } from '../world'
 import { sound } from '../audio'
@@ -133,7 +133,7 @@ function CaseStudy({ index, origin, from, onClose, onNav }: { index: number; ori
           )}
           <motion.div className="chips" {...stagger(5)}>{p.stack.map((s) => <span className="chip" key={s}>{s}</span>)}</motion.div>
           <motion.div className="cta" {...stagger(6)}>
-            {p.url && <a className="btn primary" href={p.url} target="_blank" rel="noopener" data-cursor="Open">Visit live ↗</a>}
+            {p.url && <a className="btn primary" href={p.url} target="_blank" rel="noopener" data-cursor="Open">{isDownload(p) ? 'Download' : 'Visit live'} ↗</a>}
             {p.repo && <a className="btn" href={p.repo} target="_blank" rel="noopener" data-cursor="Code">Source on GitHub ↗</a>}
           </motion.div>
         </div>
@@ -229,7 +229,7 @@ export function Dives({ openId, setOpenId }: { openId: string | null; setOpenId:
       <p className="mono hint">{quality.touch ? 'Tap a project to descend into its case study' : 'Hover to peek · click to descend into the case study'}</p>
 
       <div className="dive-list" onPointerLeave={() => setHover(null)}>
-        {featured.map((p, i) => (
+        {featured.map((p) => (
           <motion.article
             key={p.id}
             className="dive"
@@ -246,7 +246,7 @@ export function Dives({ openId, setOpenId }: { openId: string | null; setOpenId:
               data-cursor="Open"
               aria-label={`Open ${p.title} case study`}
             >
-              <span className="d mono">−{38 + i * 11} m</span>
+              <span className="d mono">−{depthOf(p.id)} m</span>
               <span className="dive-title">
                 <BendText text={p.title} preset="title" />
                 {p.alt && <span className="dev" aria-hidden="true">{p.alt}</span>}

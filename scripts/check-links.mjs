@@ -1,7 +1,7 @@
 // Pings every external link on the site. Network required. Run: npm run check:links
-import { featured, shallows, profile } from '../src/data.ts'
+import { allProjects, profile } from '../src/data.ts'
 
-const urls = [...new Set([profile.site, profile.github, profile.linkedin, profile.resume, ...[...featured, ...shallows].flatMap((p) => [p.url, p.repo]).filter(Boolean)])]
+const urls = [...new Set([profile.site, profile.github, profile.linkedin, profile.hologram, ...allProjects.flatMap((p) => [p.url, p.repo]).filter(Boolean)])]
 // linkedin blocks bots with a 999; treat it as fine
 const ok = (u, s) => (s >= 200 && s < 400) || (u.includes('linkedin.com') && s === 999)
 

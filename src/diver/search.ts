@@ -1,4 +1,4 @@
-import { allProjects } from '../data.ts'
+import { allProjects, isDownload } from '../data.ts'
 import { buildCorpus, counts, type Passage } from './corpus.ts'
 
 /**
@@ -121,7 +121,7 @@ function listIntent(question: string): Answer | null {
     return { kind: 'fact', text: `There are ${counts.total} projects on this site: ${counts.featured} featured in the dive log and ${counts.reef} more in the reef.`, more: [], sources: [{ label: 'The projects on this site' }] }
   }
   if (/(how many|which|what|list|any).*(production|deployed|live|shipped|real users)|(production|deployed|live|shipped).*(how many|which|projects)/.test(n) && /project|app|site|thing|have|has|built/.test(n)) {
-    const live = allProjects.filter((p) => p.url)
+    const live = allProjects.filter((p) => p.url && !isDownload(p))
     return {
       kind: 'fact',
       text: `I don’t grade my projects as “production-grade”, so I won’t claim a number for that. What my records do show: ${live.length} of ${counts.total} projects have a live, deployed link: ${live.map((p) => p.title).join(', ')}.`,

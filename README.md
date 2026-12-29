@@ -67,7 +67,7 @@ The key never reaches the browser. The function allows only the site's origins, 
 ### 🪼 Plankton count (the contribution graph)
 Drawn on a single `<canvas>` instead of hundreds of animated DOM cells (that one change removed a 1-second stall). Data comes live from a public contributions API, merged day by day with a bundled snapshot so private activity is kept, then refreshed every 10 minutes and on tab focus. A daily GitHub Action refreshes the snapshot so the numbers stay honest even if the API is down.
 
-### 📓 Real writeups for all 23 projects
+### 📓 Real writeups for all 30 projects
 Every project, featured or not, has the same case-study window: the problem, what was built, numbers, and (where it matters) what it honestly does **not** claim. A test fails the build if any project is missing one. The "why I built it" slot is left blank on purpose until I write it myself.
 
 ### 🎓 Credentials wall

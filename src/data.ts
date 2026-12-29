@@ -4,11 +4,11 @@ export const profile = {
   name: 'Jay Naik',
   email: 'naikjay208@gmail.com',
   location: 'Navsari, Gujarat · India',
-  site: 'https://jaynaik.tech',
+  site: 'https://jaynaik.antideploy.app',
   github: 'https://github.com/Jay-Naik2526',
   linkedin: 'https://www.linkedin.com/in/jay-naik-68a00231a',
   resume: '/Jay_Naik_Resume.pdf',
-  hologram: 'https://jaynaik.tech',
+  hologram: 'https://3d-portfolio-phi-inky-85.vercel.app',
 }
 
 export const roles = ['Coding Club President', 'Ambiora 2027 Vice President', 'Google Student Ambassador', 'Full-stack developer', '3D web']
@@ -42,14 +42,14 @@ export const featured: Project[] = [
   {
     id: 'kupakosh', title: 'Kupakosh', alt: 'कूपकोश', tag: 'Smart India Hackathon 2026', year: '2026', hue: 28, image: '/img/kupakosh.webp',
     blurb: 'Others search your PDFs. Kupakosh remembers.',
-    long: "A well-memory system for Oil India Limited. Every well is drawn as its recorded formation column, so engineers can see what went wrong in the same rock layers before. Built on public stand-in data, as decision support only: the engineer decides. I led Team The RAGnarok on this one.",
+    long: "A well-memory system for Oil India Limited. Every well is drawn as its recorded formation column, so engineers can see what went wrong in the same rock layers before. Built on public stand-in data, as decision support only: the engineer decides. I led Team The RAGnarok on this one, and it was selected among the top 45 teams.",
     stack: ['Python', 'Next.js', 'RAG'], stats: [['PS', '26121'], ['Client', 'Oil India']],
     url: 'https://kupakosh.duckdns.org/', repo: GH + 'kupakosh',
   },
   {
     id: 'niyamkosh', title: 'NiyamKosh', alt: 'नियमकोश', tag: 'Smart India Hackathon 2026', year: '2026', hue: 190, image: '/img/niyamkosh.webp',
     blurb: 'Describe what you are buying. Get the right Indian Standard.',
-    long: 'An AI recommendation engine for BIS: describe a procurement need and get the applicable Indian Standard, plus your tender back, corrected. Hybrid retrieval (MiniLM and BM25 into a cross-encoder) that never invents a standard, in eleven Indian languages through Bhashini.',
+    long: 'An AI recommendation engine for BIS: describe a procurement need and get the applicable Indian Standard, plus your tender back, corrected. Hybrid retrieval (MiniLM and BM25 into a cross-encoder) that never invents a standard, in eleven Indian languages through Bhashini. Selected among the top 45 teams.',
     stack: ['FastAPI', 'MiniLM + BM25', 'Cross-encoder', 'Bhashini'],
     stats: [['27,687', 'standards indexed'], ['4,917', 'real tenders read'], ['70,366', 'co-citation links'], ['0', 'standards invented']],
     url: 'https://niyamkosh.indiasouthcentral.cloudapp.azure.com/#draft', repo: GH + 'niyamkosh',
@@ -62,11 +62,25 @@ export const featured: Project[] = [
     url: 'https://or-studio.antideploy.app/#/', repo: GH + 'or-studio',
   },
   {
-    id: 'studysync', title: 'StudySync', tag: 'Live · used by real students', year: '2025', hue: 18, image: '/img/studysync.webp',
+    id: 'lyrix', title: 'Lyrix', tag: 'Desktop app · Mac and Windows', year: '2026', hue: 16, image: '/img/lyrix.webp',
+    blurb: 'Your music has words. Stop squinting at them.',
+    long: 'A desktop app that throws the lyrics of whatever you are playing across your screen, word by word, in time. It follows Spotify and Apple Music, has sixteen lyric styles, a full-screen view and an edge glow that takes its colour from the album cover and moves with the sound. The Mac app is native Swift; the Windows version is Electron.',
+    stack: ['Swift', 'SwiftUI', 'Core Animation', 'Electron'], stats: [['16', 'lyric styles'], ['2', 'platforms']],
+    url: GH + 'lyrix/releases/latest', repo: GH + 'lyrix',
+  },
+  {
+    id: 'summit-city', title: 'Summit City', tag: 'Placement prep · personal plans', year: '2026', hue: 230, image: '/img/summit-city.webp',
+    blurb: 'Pick the job. Climb the plan that gets you there.',
+    long: 'A free placement-prep planner. Answer a few questions about the role you want, your dates and your hours, and it builds a week-by-week plan of coding problems, courses and interview topics, drawn as a town on a mountain that lights up as you climb.',
+    stack: ['React 19', 'TypeScript', 'MongoDB', 'Vercel Functions'], stats: [['150', 'problems, all free'], ['18', 'roles'], ['422', 'companies']],
+    url: 'https://summit-city.vercel.app', repo: GH + 'summit-city',
+  },
+  {
+    id: 'studysync', title: 'StudySync', tag: '1st prize, Amrit Manthan · used by real students', year: '2025', hue: 18, image: '/img/studysync.webp',
     blurb: 'Your semester, mapped.',
-    long: 'A deployed, multi-user academic platform for NMIMS Shirpur: live attendance via SAP automation, a marks hub with a what-if goal calculator, AI study tools powered by Gemini, and a full faculty mentor management system.',
+    long: 'A deployed, multi-user academic platform for NMIMS Shirpur: live attendance via SAP automation, a marks hub with a what-if goal calculator, AI study tools powered by Gemini, a deadlines page fed from Outlook with Telegram reminders, and a full faculty mentor management system. Won 1st prize at Amrit Manthan, NMIMS.',
     stack: ['React 19', 'Node.js', 'MongoDB', 'Playwright', 'Gemini'], stats: [['Live', 'multi-user'], ['SAP', 'auto-sync']],
-    url: 'https://studysync-inky.vercel.app', repo: GH + 'studysync',
+    url: 'https://studysync-inky.vercel.app',
   },
   {
     id: 'skyflix', title: 'Skyflix', tag: 'Movies and series · admin panel', year: '2025', hue: 5, image: '/img/skyflix.webp',
@@ -85,13 +99,43 @@ export const featured: Project[] = [
 
 
 
-/** Everything beyond the featured eight. Each one opens the same case-study window. */
+/** Everything beyond the featured projects. Each one opens the same case-study window. */
 export const reef: Project[] = [
+  {
+    id: 'angreji-mitra', title: 'Angreji Mitra', alt: 'અંગ્રેજી મિત્ર', tag: 'Offline app · Gujarati to English', year: '2026', hue: 222, image: '/img/angreji-mitra.webp',
+    blurb: 'Twenty calm minutes of English a day, taught in Gujarati.',
+    long: 'A free app that teaches spoken English to Gujarati-speaking adults. Every button and explanation is in Gujarati; English is only the thing being learned. Listen, say it aloud, take a gentle quiz and review saved words, for twelve weeks. It installs on a phone, works offline and needs no account.',
+    stack: ['JavaScript', 'PWA', 'Whisper', 'Web Speech API', 'Vite'], stats: [['72', 'daily lessons'], ['600', 'phrases']], url: 'https://angreji-mitra.vercel.app', repo: GH + 'angreji-mitra',
+  },
+  {
+    id: 'sgm', title: 'SGM Shiroiya School', tag: 'Three.js · school redesign', year: '2026', hue: 330, image: '/img/sgm.webp',
+    blurb: 'My old school’s website, rebuilt around a 3D model of its campus.',
+    long: 'A redesign of the website of S.G.M. Shiroiya English School in Navsari, where I studied. The home page is a scroll-driven tour of the campus in 3D, and the pages, galleries and videos behind it are reorganised with a site-wide search.',
+    stack: ['React', 'Three.js (R3F)', 'GSAP', 'Lenis'], stats: [['51', 'pages']], repo: GH + 'sgmshiroiya',
+  },
+  {
+    id: 'tee-hall', title: 'TEE Hall', tag: 'SvelteKit · study notes', year: '2026', hue: 36, image: '/img/tee-hall.webp',
+    blurb: 'Fill in your hall ticket, take a seat, open the notes.',
+    long: 'A home for my class’s exam notes, styled as an exam hall: a hall ticket at the door, a desk of subject folders and a fast reader. Every page is turned into images ahead of time, so a 300-page document opens as easily as a 3-page one, even on a phone.',
+    stack: ['Svelte', 'TypeScript', 'Vite', 'GitHub Pages'], stats: [['2,999', 'pages'], ['7', 'subjects']], url: 'https://jay-naik2526.github.io', repo: GH + 'notes-website',
+  },
+  {
+    id: 'compiler-lab', title: 'Compiler Lab', tag: 'Team of three · compiler design', year: '2026', hue: 210, image: '/img/compiler-lab.webp',
+    blurb: 'A small compiler you can rewind.',
+    long: 'A complete compiler for a small C-like language, made for our Compiler Design course by a team of three. It compiles as you type and shows every stage, from tokens to optimised code, then lets you scrub through the running program step by step. When code breaks, it repairs one error at a time and recompiles to check each fix.',
+    stack: ['Python', 'FastAPI', 'PLY', 'Monaco'], stats: [['102', 'tests passing'], ['6', 'stages']], repo: 'https://github.com/ParvaB/AI-Based-Compiler-Debugger',
+  },
+  {
+    id: 'icngt', title: 'ICNGT 2027', tag: 'Conference site · team project', year: '2026', hue: 2, image: '/img/icngt.webp',
+    blurb: 'The website for an international conference at NMIMS Shirpur.',
+    long: 'The site for the International Conference on Next Generation Technologies for Sustainable Development, to be held at NMIMS Shirpur in July 2027. It covers the call for papers, tracks, committees, dates, registration, submission and accommodation. I built most of it, with two teammates.',
+    stack: ['React', 'Vite', 'Vercel'], url: 'https://nmims-icngt.vercel.app', repo: 'https://github.com/icngtnmims/nmims-icngt',
+  },
   {
     id: 'holo', live: 'holo', title: 'Holographic Portfolio', tag: 'Three.js · WebGL', year: '2026', hue: 200,
     blurb: 'My previous portfolio: a holographic 3D world you fly through.',
     long: 'A fully immersive portfolio built with React and Three.js. A glowing rotating core for home, hexagonal data nodes for about, a 3D carousel of projects, a floating cloud of skills and interactive icons for contact, all lit with bloom and a vignette, with separate camera rigs for phones and desktops.',
-    stack: ['React 19', 'Three.js', 'R3F', 'Bloom', 'Vite'], url: 'https://jaynaik.tech', repo: GH + '3d-portfolio',
+    stack: ['React 19', 'Three.js', 'R3F', 'Bloom', 'Vite'], url: 'https://3d-portfolio-phi-inky-85.vercel.app', repo: GH + '3d-portfolio',
   },
   {
     id: 'base', title: 'Base Platform', tag: 'MERN · role dashboards', year: '2025', hue: 215, image: '/img/base.webp',
@@ -163,19 +207,19 @@ export const reef: Project[] = [
     id: 'stock', title: 'Smart Stock', tag: 'React · inventory API', year: '2026', hue: 160, image: '/img/smartstock.webp',
     blurb: 'A stock tracking dashboard with an audit trail.',
     long: 'An inventory dashboard backed by a REST API for products, categories and stock transactions, with sign-in and an audit log that records every change.',
-    stack: ['React', 'Node.js', 'Express'], url: GH + 'smart-stock', repo: GH + 'smart-stock',
+    stack: ['React', 'Node.js', 'Express'], repo: GH + 'smart-stock',
   },
   {
     id: 'fire', title: 'Fire Evacuation', tag: 'DAIoT · ESP32 + MQTT', year: '2026', hue: 12, image: '/img/fireguard.webp',
     blurb: 'A smart evacuation system that routes people away from the fire.',
     long: 'An IoT project that senses danger and finds the safest way out. ESP32 sensors report over MQTT, a Python backend models the building as a graph and recomputes the shortest safe route with Dijkstra as conditions change, and a live dashboard shows the state over WebSockets.',
-    stack: ['Python', 'Flask', 'ESP32', 'MQTT', 'Dijkstra'], url: GH + 'fire-evacuation-system', repo: GH + 'fire-evacuation-system',
+    stack: ['Python', 'Flask', 'ESP32', 'MQTT', 'Dijkstra'], repo: GH + 'fire-evacuation-system',
   },
   {
     id: 'resume', title: 'Resume Analyzer', tag: 'Python · Streamlit', year: '2025', hue: 250, image: '/img/resume.webp',
     blurb: 'Match a résumé against a job description and see the skill gap.',
     long: 'A small Streamlit app that reads a résumé and a job description, pulls out the skills in each, scores the match, charts it, lists the skills that match and the ones missing, and exports the result as a PDF report.',
-    stack: ['Python', 'Streamlit', 'Matplotlib', 'FPDF'], url: GH + 'Resume_Analyzer', repo: GH + 'Resume_Analyzer',
+    stack: ['Python', 'Streamlit', 'Matplotlib', 'FPDF'], repo: GH + 'Resume_Analyzer',
   },
   {
     id: 'tcs', title: 'TCS Notes', tag: 'HTML + CSS · study notes', year: '2026', hue: 60, image: '/img/tcsnotes.webp',
@@ -188,10 +232,13 @@ export const reef: Project[] = [
 /** Every project, in the order the case-study window pages through them. */
 export const allProjects: Project[] = [...featured, ...reef]
 
-/** The depth label shown beside a project (featured go −38 to −115 m, the reef continues below). */
+/** A download page is a link worth showing, but it is not a live site. */
+export const isDownload = (p: Project) => !!p.url?.includes('/releases/')
+
+/** The depth label shown beside a project (featured first, the reef continues below). */
 export const depthOf = (id: string) => {
   const f = featured.findIndex((p) => p.id === id)
-  if (f >= 0) return 40 + f * 13 // the dive log runs 40 to 130 m
+  if (f >= 0) return 40 + Math.round((f * 80) / Math.max(1, featured.length - 1)) // the dive log runs 40 to 120 m
   const r = Math.max(0, reef.findIndex((p) => p.id === id))
   return 130 + Math.round((r * 30) / Math.max(1, reef.length - 1)) // the reef runs 130 to 160 m
 }
@@ -212,6 +259,83 @@ export interface Writeup {
  * `why` stays empty until it is filled in with the author's own words; the page only shows it when present.
  */
 export const writeups: Record<string, Writeup> = {
+  lyrix: {
+    problem: "Lyrics in a music player live in a small panel you have to keep switching to. I wanted them on the screen itself, in time with the song, while I do something else.",
+    built: [
+      "A native Mac app in Swift that follows Spotify and Apple Music and draws the words over the desktop, on the lock screen, at the notch or full screen.",
+      "Sixteen lyric styles, from a star constellation to a terminal, plus an automatic mode that picks a style to suit how fast the song is sung.",
+      "An edge glow coloured from the album cover that moves with the sound, and tools to swap, paste or re-time lyrics, remembered for each song.",
+      "A Windows version in Electron with all sixteen styles, connected to the Windows media controls.",
+    ],
+    numbers: [["16", "lyric styles"], ["2", "platforms: Mac and Windows"], ["0", "accounts or analytics"]],
+    why: "",
+    honest: "Neither app is signed, so macOS and Windows both warn you the first time. The Windows version is newer and less tested. Lyrics come from the open LRCLIB database, so some songs have none and timing can vary.",
+  },
+  'summit-city': {
+    problem: "Placement prep advice is the same long list for everyone. It ignores the job you want, the weeks you have left and what you already know, so most people start strong and lose the thread.",
+    built: [
+      "A questionnaire that builds a personal week-by-week plan for one role or two combined, moves your target companies’ most-asked problems earlier, and warns you when the hours do not add up.",
+      "Spaced revision that brings each problem back after 3, 7 and 21 days, and a button to push the whole plan back a week when you fall behind.",
+      "Interview prep beyond coding: core subjects, SQL, aptitude, system design, a story bank for HR questions and an applications tracker.",
+      "Accounts with progress saved to MongoDB, so it follows you across devices and catches up after you have been offline.",
+    ],
+    numbers: [["150", "problems, every one free on LeetCode"], ["18", "roles to plan for"], ["422", "companies with their most-asked problems"], ["33", "tests passing"]],
+    why: "",
+    honest: "The company lists come from a public dataset last updated in October 2025, so they show what was asked, not what will be.",
+  },
+  'angreji-mitra': {
+    problem: "Most apps that teach English assume you can already read some, and they rush you with timers, lives and red screens. An adult who speaks only Gujarati is lost on the first page.",
+    built: [
+      "A twelve-week daily course where every instruction is in Gujarati and each English phrase is also written in Gujarati letters.",
+      "Speaking practice that listens and compares forgivingly. Where a phone’s own speech recognition is blocked, a small Whisper model runs on the device instead.",
+      "Gentle quizzes with no timers or lives, and saved words that come back for review at growing intervals.",
+      "Large text and big buttons throughout, and it installs to the home screen and works offline.",
+    ],
+    numbers: [["12", "weeks of lessons"], ["72", "daily lessons"], ["600", "phrases"], ["38", "tests passing"]],
+    why: "",
+  },
+  sgm: {
+    problem: "A school’s website holds years of notices, galleries and pages that parents cannot find their way through, and nothing on it shows what the place feels like.",
+    built: [
+      "A scroll-driven home page that walks you through a 3D model of the campus, with a loader that waits until the scene is ready.",
+      "The school’s pages, photo galleries and videos reorganised under one clear menu, with search across the whole site.",
+      "A phone layout checked for overflow and readable contrast.",
+    ],
+    numbers: [["51", "pages"], ["8", "videos"], ["1", "3D campus"]],
+    why: "",
+    honest: "This is a redesign I built. It is not the school’s live website, so the link goes to the code.",
+  },
+  'tee-hall': {
+    problem: "Before the term-end exams, notes were scattered across PDFs, slides and chat groups, and a big PDF on a phone is slow to open and slower to scroll.",
+    built: [
+      "A build step that turns every PDF, slide deck and document into page images at two sizes, with a blurred preview for each page.",
+      "A reader that fetches one page at a time and keeps only the pages near the screen loaded, so document length stops mattering.",
+      "A desk of subject folders, an exam timetable, a notice board and links you can share.",
+    ],
+    numbers: [["2,999", "pages of notes"], ["29", "documents"], ["7", "subjects"]],
+    why: "",
+  },
+  'compiler-lab': {
+    problem: "Compiler Design is taught as six separate stages on a whiteboard. It is hard to see how one line of code travels through all of them, or what the optimiser really changed.",
+    built: [
+      "The full path from lexer and parser to intermediate code, an optimiser and a virtual machine, compiled again on every keystroke.",
+      "A time-travel debugger that plays the program forwards or backwards, showing variables, arrays and the call stack at each step.",
+      "An auto-fix that repairs one error at a time and recompiles after each, so every fix is checked before the next.",
+      "An optimiser view that shows the code before and after, and runs both versions to confirm they behave the same.",
+    ],
+    numbers: [["6", "compiler stages, all visible"], ["102", "tests passing"], ["3", "people on the team"]],
+    why: "",
+    honest: "It compiles a small teaching language, not C. The AI explanations are optional and need your own key; everything else works offline.",
+  },
+  icngt: {
+    problem: "An international conference needs one official place for authors, reviewers and attendees: what to submit, by when, who is on the committee and how to register.",
+    built: [
+      "Pages for the call for papers, committees, important dates, submission, publication, registration, accommodation, downloads and a gallery.",
+      "A shared layout with the institutions’ branding, a live ticker for updates and a photo carousel of the campus.",
+    ],
+    numbers: [["12", "pages"], ["6", "conference tracks"], ["3", "people on the team"]],
+    why: "",
+  },
   'coding-club': {
     problem: "A club that runs events, contests, CTFs and recruitment across two campuses and three departments (DSA, Web and Cybersecurity) needed one home for all of it, and a front door that actually felt like the club.",
     built: [
@@ -267,6 +391,7 @@ export const writeups: Record<string, Writeup> = {
       "A live attendance dashboard fed by automated SAP scraping with Playwright, on a manual button and a nightly sync, plus a class-count engine that projects how many lectures and labs each professor still owes.",
       "A marks hub with interactive charts and a what-if goal calculator, and AI study tools on Google Gemini: notes, quizzes, an adaptive planner and a chatbot that knows your own attendance and grades.",
       "A mentor system: share a MNT-XXXXX code and students enrol themselves, mentors see only their own mentees, and applications (sick leave, test absence with a medical certificate) are approved or rejected with remarks.",
+      "A deadlines page for third-year students that syncs from Outlook, with a Telegram bot that sends new deadlines, reminders and a morning summary.",
     ],
     numbers: [["2", "roles: student and mentor"], ["8", "data models"], ["10", "API route groups"], ["Nightly", "automatic SAP sync"]],
     why: "",
@@ -579,13 +704,13 @@ export interface NowItem { title: string; line: string; proof?: string[] }
  * What I'm focused on right now. Edit this list once a month and bump `nowUpdated`, so a stale list is visible.
  * Everything here is something that is actually true today.
  */
-export const nowUpdated = '2026-11'
+export const nowUpdated = '2026-12'
 export const nowItems: NowItem[] = [
   { title: 'Leading the Coding Club', line: 'Running events, contests and the club platform at NMIMS Shirpur as President.', proof: ['coding-club'] },
   { title: 'Ambiora 2027', line: 'Vice President of Ambiora, the NMIMS inter-campus techfest, planned for around 1,000 participants.', proof: ['ambiora'] },
   { title: 'Monthly Gemini sessions', line: 'As a Google Student Ambassador on the Shirpur campus, one session a month introducing students to new Gemini features.' },
-  { title: 'Smart India Hackathon 2026', line: 'Kupakosh for Oil India and NiyamKosh for BIS, leading the team through measured, honest retrieval systems.', proof: ['kupakosh', 'niyamkosh'] },
-  { title: 'Keeping StudySync alive', line: 'A live platform used by real students, so attendance sync and the mentor system keep getting small fixes.', proof: ['studysync'] },
+  { title: 'Smart India Hackathon 2026', line: 'Kupakosh for Oil India and NiyamKosh for BIS, leading the team through measured, honest retrieval systems. Both were selected among the top 45 teams.', proof: ['kupakosh', 'niyamkosh'] },
+  { title: 'Keeping StudySync alive', line: 'A live platform used by real students, now with Outlook deadlines and Telegram reminders alongside attendance and marks.', proof: ['studysync'] },
   { title: 'Looking for what is next', line: 'Internships and freelance work in full-stack web, IoT and retrieval systems.' },
 ]
 

@@ -16,7 +16,7 @@ export function Palette({ open, setOpen, openCase, copy, toggleSound, ask, quick
     ...allProjects.map((p) => ({ id: 'p' + p.id, label: p.title, hint: 'Open case study', run: () => openCase(p.id) })),
     { id: 'l1', label: 'GitHub', hint: 'Link ↗', run: () => window.open(profile.github, '_blank', 'noopener') },
     { id: 'l2', label: 'LinkedIn', hint: 'Link ↗', run: () => window.open(profile.linkedin, '_blank', 'noopener') },
-    { id: 'l3', label: 'Holographic 3D portfolio', hint: 'jaynaik.tech ↗', run: () => window.open(profile.hologram, '_blank', 'noopener') },
+    { id: 'l3', label: 'Holographic 3D portfolio', hint: 'Link ↗', run: () => window.open(profile.hologram, '_blank', 'noopener') },
     { id: 'l4', label: 'Résumé', hint: 'PDF ↗', run: () => window.open(profile.resume, '_blank', 'noopener') },
     { id: 'a9', label: 'Quick view', hint: 'Short version, for recruiters', run: quick },
     { id: 'a0', label: 'Ask the diver', hint: 'Chat about my work', run: ask },
